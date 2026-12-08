@@ -5,8 +5,8 @@ require'db.php';
 // REQUEST METHOD: 
 
 //REQUEST = asking for something (German: Anfrage)
-//METHOD = the way you do it (Art / Methode)
-//POST = sending something (schicken)
+//METHOD = What should it be inside (Art / Methode)
+//POST = sending something to phpmyadmin (schicken)
        
     
 if($_SERVER['REQUEST_METHOD'] === 'POST'){ 
@@ -18,4 +18,6 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
     $sql = "INSERT INTO users (firstname, lastname, email) VALUES ( '$firstname','$lastname','$email');";
 
     mysqli_query($conn,$sql);
+
+    
 }
