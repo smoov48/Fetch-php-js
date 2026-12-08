@@ -1,0 +1,38 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP + MYSQL + AJAX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Ajax with PHP and MYSQL</h1>
+ 
+    <section class="btn">
+        <h2>GET - bring Users from Database </h2>
+        <button id="btn-sql-fetch"> GET with fetch</button>
+    </section>
+    
+    <section class="output">
+        <h2>Result: </h2>
+        <div id="output"></div>
+    </section>
+
+    <section class="create">
+        <h2>POST - Create Users from Database</h2>
+    </section>
+
+    <section class="POST-create">
+        <form class="form">   
+            <label>Firstname: </label><input type="text" name="firstname" placeholder="Firstname">
+            <label>Lastname: </label><input type="text" name="lastname" placeholder="Lastname">
+            <label>E-mail: </label><input type="text" name="email" placeholder="Email">
+
+            <button type="submit" id="submit"> Submit</button>
+        </form>
+    </section>
+
+    <script src="app.js"></script>
+    <script src="app2.js"></script>
+</body>
+</html>
